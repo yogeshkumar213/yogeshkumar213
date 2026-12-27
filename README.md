@@ -16,4 +16,4 @@ Software Developer specializing in **Full-Stack Web Development (MERN & Python)*
 - **[Dozify](#)** – AI-powered patient intake & pre-consultation system using Node.js, Express, MongoDB, Amazon S3 (IAM), OpenAI Whisper, and Llama 3.1.
 - **[Awas](#)** – Property listings app with search/filters and session-based auth using Node.js, Express, MongoDB, EJS, and Passport.js.
 
-📫 **Reach me:** [x10yogesh@gmail.com](mailto:x10yogesh@gmail.com) | [LinkedIn](YOUR_LINKEDIN_URL)
+📫 **Reach me:** [x10yogesh@gmail.com](mailto:x10yogesh@gmail.com) | [LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/yogesh-kumar-2a0a91219/))
