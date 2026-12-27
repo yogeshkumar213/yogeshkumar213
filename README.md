@@ -13,7 +13,7 @@ Software Developer specializing in **Full-Stack Web Development (MERN & Python)*
 - **Cloud & Tools:** AWS (EC2, S3, IAM), Docker, Linux, Git, GitHub, Postman
 
 #### 🚀 Featured Projects
-- **[Dozify](#)** – AI-powered patient intake & pre-consultation system using Node.js, Express, MongoDB, Amazon S3 (IAM), OpenAI Whisper, and Llama 3.1.
-- **[Awas](#)** – Property listings app with search/filters and session-based auth using Node.js, Express, MongoDB, EJS, and Passport.js.
+- **[Dozify (Smartpreconsultation)](https://github.com/yogeshkumar213/Smartconsultation)** ([Live Demo](https://smartconsultation.vercel.app)) – AI-powered patient intake & pre-consultation system using Node.js, Express, MongoDB, Amazon S3 (IAM), OpenAI Whisper, and Llama 3.1.
+- **[Awas (Airbnb)](https://github.com/yogeshkumar213/Airbnb)** ([Live Demo](https://air-bnb-5k2p.onrender.com/listings)) – Property listings app with search/filters and session-based auth using Node.js, Express, MongoDB, EJS, and Passport.js.
 
 📫 **Reach me:** [x10yogesh@gmail.com](mailto:x10yogesh@gmail.com) | [LinkedIn](https://www.linkedin.com/in/yogesh-kumar-2a0a91219/)
